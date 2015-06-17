@@ -2,14 +2,14 @@
 
 ### news/getMainNews
 
-`{`
-     `Type : ..`
-     `Items : ..`
-     `[{`
-          `PostedDate:..,`
-          `Title:...,`
-          `Text:...`
-     `}]`
-`}`
+`{
+     Type : ..
+     Items : ..
+     [{
+          PostedDate:..,
+          Title:...,
+          Text:...
+     }]
+}`
 
 
