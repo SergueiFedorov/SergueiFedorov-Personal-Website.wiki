@@ -78,4 +78,4 @@ Obtains all the data required to construct the main resume
                 "GeneralDescription": ...,
                 "Details":[...]
          }],
-}
+}`
