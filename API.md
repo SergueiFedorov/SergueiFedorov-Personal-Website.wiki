@@ -38,10 +38,10 @@ Obtains all the data required to construct the main resume
 
 `
 {  
-   "Name":"Serguei Fedorov",
-   "Phone":"773 517 8833",
-   "Email":"me@sergueifedorov.com",
-   "Address":"1332 West Barry Chicago IL 60657",
+   "Name": ...,
+   "Phone": ...,
+   "Email": ...,
+   "Address": ...,
    "Education":[{
          "Description":...,
          "GPA": ...,
