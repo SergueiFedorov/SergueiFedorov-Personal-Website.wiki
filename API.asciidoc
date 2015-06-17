@@ -3,12 +3,12 @@
 [source, json]
 ----
 {
-     "Type" : ...,
+     "Type" : "...",
      "Items" : 
      [{
-          "PostedDate" :..,
-          "Title" :...,
-          "Text" :...
+          "PostedDate" : "...",
+          "Title" : "...",
+          "Text" : "..."
      }]
 }
 ----
@@ -18,12 +18,12 @@
 [source, json]
 ----
 {
-     "Type" : ...,
+     "Type" : "...",
      "Items" :
      [{
-          "Name" : ...,
-          "AboutText" : ...,
-          "ProfilePicture" : ...
+          "Name" : "...",
+          "AboutText" : "...",
+          "ProfilePicture" : "..."
      }]
 }
 ----
