@@ -50,46 +50,50 @@ Obtains an array of portfolio items. Each portfolio item has an array of links t
 
 Obtains all the data required to construct the main resume
 
-
+[source, json]
+----
 {  
-   "Name": ...,
-   "Phone": ...,
-   "Email": ...,
-   "Address": ...,
+   "Name": "...",
+   "Phone": "...",
+   "Email": "...",
+   "Address": "...",
    "Education":[{
-         "Description":...,
-         "GPA": ...,
-         "DegreeType": ...,
-         "University": ...,
-         "StartDate": ...,
-         "EndDate": ...
+         "Description": "...",
+         "GPA": "...",
+         "DegreeType": "...",
+         "University": "...",
+         "StartDate": "...",
+         "EndDate": "..."
     }],
     "TechnicalSkills":[  
       {  
-         "Title": ...,
+         "Title": "...",
          "Items":[  
-            ...,
+            "...",
          ]
       }],
       "WorkExperience":[  
       {  
-         "Employer": ...,
-         "Title": ...,
-         "StartDate": ...,
-         "EndDate": ...,
+         "Employer": "...",
+         "Title": "...",
+         "StartDate": "..."
+         "EndDate": "...",
          "RoleDescriptions":[{
-                "GeneralDescription": ...,
-                "Details":[...]
+                "GeneralDescription": "...",
+                "Details":[
+                     "..."
+                ]
          }],
       "OtherExperience":[  
        {  
-         "Title": ...,
-         "Platform": ...,
-         "Role": ...,
-         "StartDate": ...,
-         "EndDate": ...,
+         "Title": "...",
+         "Platform": "...",
+         "Role": "...",
+         "StartDate": "...",
+         "EndDate": "...",
          "RoleDescriptions":[{
-                "GeneralDescription": ...,
-                "Details":[...]
+                "GeneralDescription": "...",
+                "Details":["..."]
          }],
 }
+----
