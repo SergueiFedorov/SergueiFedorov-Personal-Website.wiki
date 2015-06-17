@@ -56,4 +56,26 @@ Obtains all the data required to construct the main resume
          "Items":[  
             ...,
          ]
-      },`
+      }],
+      "WorkExperience":[  
+      {  
+         "Employer": ...,
+         "Title": ...,
+         "StartDate": ...,
+         "EndDate": ...,
+         "RoleDescriptions":[{
+                "GeneralDescription": ...,
+                "Details":[...]
+         }],
+      "OtherExperience":[  
+       {  
+         "Title": ...,
+         "Platform": ...,
+         "Role": ...,
+         "StartDate": ...,
+         "EndDate": ...,
+         "RoleDescriptions":[{
+                "GeneralDescription": ...,
+                "Details":[...]
+         }],
+}
