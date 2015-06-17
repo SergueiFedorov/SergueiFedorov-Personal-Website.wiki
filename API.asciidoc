@@ -1,7 +1,8 @@
 ## News
 ### news/getMainNews
-++
-`{
+[source, json]
+----
+{
      "Type" : ..
      "Items" : 
      [{
@@ -9,8 +10,8 @@
           "Title" :...,
           "Text" :...
      }]
-}`
-
+}
+----
 ## About
 ### about/getProfile
 
