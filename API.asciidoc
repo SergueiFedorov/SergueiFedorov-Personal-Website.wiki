@@ -3,7 +3,7 @@
 [source, json]
 ----
 {
-     "Type" : ..
+     "Type" : ...,
      "Items" : 
      [{
           "PostedDate" :..,
@@ -15,7 +15,9 @@
 ## About
 ### about/getProfile
 
-`{
+[source, json]
+----
+{
      "Type" : ...,
      "Items" :
      [{
@@ -23,14 +25,18 @@
           "AboutText" : ...,
           "ProfilePicture" : ...
      }]
-}`
+}
+----
 
 ## Portfolio
 ### portfolio/items
 
 Obtains an array of portfolio items. Each portfolio item has an array of links to external resources.
 
+[source, json]
+----
 `[{"Title" : ..., "Text" : ..., "Image" : ..., "Links" : [{ "url" : ..., "Icon" : ... }]}]`
+----
 
 ## Resume
 ### resume/data
