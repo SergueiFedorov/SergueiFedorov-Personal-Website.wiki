@@ -35,7 +35,14 @@ Obtains an array of portfolio items. Each portfolio item has an array of links t
 
 [source, json]
 ----
-`[{"Title" : ..., "Text" : ..., "Image" : ..., "Links" : [{ "url" : ..., "Icon" : ... }]}]`
+[{"Title" : "...", 
+   "Text" : "...", 
+   "Image" : "...", 
+   "Links" : 
+         [{ "url" : "...",
+            "Icon" : "..." 
+         }]
+}]
 ----
 
 ## Resume
