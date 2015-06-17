@@ -1,6 +1,6 @@
 ## News
 ### news/getMainNews
-==
+++
 `{
      "Type" : ..
      "Items" : 
@@ -36,7 +36,7 @@ Obtains an array of portfolio items. Each portfolio item has an array of links t
 
 Obtains all the data required to construct the main resume
 
-=
+
 {  
    "Name": ...,
    "Phone": ...,
@@ -78,5 +78,4 @@ Obtains all the data required to construct the main resume
                 "GeneralDescription": ...,
                 "Details":[...]
          }],
-}=
-
+}
