@@ -56,4 +56,4 @@ Obtains all the data required to construct the main resume
          "Items":[  
             ...,
          ]
-      },
+      },`
