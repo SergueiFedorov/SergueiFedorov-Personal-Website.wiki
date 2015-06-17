@@ -14,4 +14,4 @@ As of right now there are none, but I will be implementing a token system in the
 
 ## Where do I find a documentation for the API?
 
-Right now it is in the API section of this Github page. I will however be moving it into the website itself once I build out the database tables and add the front end portion.
+Right now it is in the [API section of the Github wiki](https://github.com/SergueiFedorov/SergueiFedorov-Personal-Website/wiki/API). I will however be moving it into the website itself once I build out the database tables and add the front end portion.
